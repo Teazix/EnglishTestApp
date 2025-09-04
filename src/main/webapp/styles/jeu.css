@@ -1,0 +1,124 @@
+:root {
+    --primary-color: #3f51b5;
+    --primary-light: #7986cb;
+    --secondary-color: #f44336;
+    --background-color: #e8eaf6;
+    --card-background: #ffffff;
+    --text-color: #212121;
+    --shadow-light: rgba(0, 0, 0, 0.1);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 2rem;
+    line-height: 1.6;
+}
+
+h1 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+    text-align: center;
+    text-shadow: 1px 1px 2px var(--shadow-light);
+}
+
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+a:hover {
+    color: var(--primary-color);
+}
+
+.question {
+    background-color: var(--card-background);
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px var(--shadow-light);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    animation: fadeIn 1s ease-out;
+}
+
+.question p {
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.mr {
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 1.2rem;
+}
+
+.flex input[type="text"] {
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    width: 150px;
+}
+
+.flex input[type="text"]:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 5px rgba(63, 81, 181, 0.5);
+}
+
+button[type="submit"] {
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--card-background);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--primary-light);
+    transform: translateY(-2px);
+}
+
+p:last-child {
+    font-style: italic;
+    color: #9e9e9e;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
+
+.realise {
+    font-style: italic;
+    color: #9e9e9e;
+    font-size: 0.9rem;
+    margin-top: 2rem;
+}
